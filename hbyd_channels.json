@@ -1,0 +1,587 @@
+[
+ {
+  "no": 1,
+  "name": "CCTV-1HD",
+  "code": "Umai:CHAN/111128@BESTV.SMG.SMG"
+ },
+ {
+  "no": 2,
+  "name": "CCTV-2HD",
+  "code": "Umai:CHAN/5000036@BESTV.SMG.SMG"
+ },
+ {
+  "no": 3,
+  "name": "CCTV-3HD",
+  "code": "Umai:CHAN/638727c125355"
+ },
+ {
+  "no": 4,
+  "name": "CCTV-4HD",
+  "code": "Umai:CHAN/5000037@BESTV.SMG.SMG"
+ },
+ {
+  "no": 5,
+  "name": "CCTV-5HD",
+  "code": "Umai:CHAN/638727e617ca0"
+ },
+ {
+  "no": 6,
+  "name": "CCTV-6HD",
+  "code": "Umai:CHAN/638728804b1f9"
+ },
+ {
+  "no": 7,
+  "name": "CCTV-7HD",
+  "code": "Umai:CHAN/5000038@BESTV.SMG.SMG"
+ },
+ {
+  "no": 8,
+  "name": "CCTV-8HD",
+  "code": "Umai:CHAN/638728970aa82"
+ },
+ {
+  "no": 9,
+  "name": "CCTV-9HD",
+  "code": "Umai:CHAN/5000039@BESTV.SMG.SMG"
+ },
+ {
+  "no": 10,
+  "name": "CCTV-10HD",
+  "code": "Umai:CHAN/3949784@BESTV.SMG.SMG"
+ },
+ {
+  "no": 11,
+  "name": "CCTV-11HD",
+  "code": "Umai:CHAN/6000053@BESTV.SMG.SMG"
+ },
+ {
+  "no": 12,
+  "name": "CCTV-12HD",
+  "code": "Umai:CHAN/5000040@BESTV.SMG.SMG"
+ },
+ {
+  "no": 13,
+  "name": "CCTV-新闻HD",
+  "code": "Umai:CHAN/6000054@BESTV.SMG.SMG"
+ },
+ {
+  "no": 14,
+  "name": "CCTV-14HD",
+  "code": "Umai:CHAN/3949788@BESTV.SMG.SMG"
+ },
+ {
+  "no": 15,
+  "name": "CCTV-音乐HD",
+  "code": "Umai:CHAN/6000055@BESTV.SMG.SMG"
+ },
+ {
+  "no": 17,
+  "name": "CCTV-17HD",
+  "code": "Umai:CHAN/638728afa13b4"
+ },
+ {
+  "no": 18,
+  "name": "CCTV-5+HD",
+  "code": "Umai:CHAN/63872908d48f9"
+ },
+ {
+  "no": 19,
+  "name": "CCTV-4K(测试)",
+  "code": "Umai:CHAN/6604ddd5cf779"
+ },
+ {
+  "no": 21,
+  "name": "湖北卫视HD",
+  "code": "Umai:CHAN/911989@BESTV.SMG.SMG"
+ },
+ {
+  "no": 22,
+  "name": "湖北经视HD",
+  "code": "Umai:CHAN/63807203543e3"
+ },
+ {
+  "no": 23,
+  "name": "湖北综合HD",
+  "code": "Umai:CHAN/638072216f7da"
+ },
+ {
+  "no": 24,
+  "name": "湖北垄上HD",
+  "code": "Umai:CHAN/638072463c333"
+ },
+ {
+  "no": 26,
+  "name": "湖北影视HD",
+  "code": "Umai:CHAN/6380728abccd2"
+ },
+ {
+  "no": 27,
+  "name": "湖北教育HD",
+  "code": "Umai:CHAN/638072a6cbbf6"
+ },
+ {
+  "no": 31,
+  "name": "聚鲨环球精选(测试)",
+  "code": "Umai:CHAN/6768bc1b2873a"
+ },
+ {
+  "no": 32,
+  "name": "优购物(测试)",
+  "code": "Umai:CHAN/676929ee19589"
+ },
+ {
+  "no": 33,
+  "name": "央广购物HD",
+  "code": "Umai:CHAN/63872966c812b"
+ },
+ {
+  "no": 37,
+  "name": "CCTV4中文国际欧洲HD",
+  "code": "Umai:CHAN/695a304176153"
+ },
+ {
+  "no": 38,
+  "name": "CCTV4中文国际美洲HD",
+  "code": "Umai:CHAN/695a308bce18e"
+ },
+ {
+  "no": 39,
+  "name": "CGTN西班牙语HD",
+  "code": "Umai:CHAN/63806f81c8eb5"
+ },
+ {
+  "no": 40,
+  "name": "CGTN法语HD",
+  "code": "Umai:CHAN/63806fb631afe"
+ },
+ {
+  "no": 41,
+  "name": "CGTN阿拉伯语HD",
+  "code": "Umai:CHAN/638071b0e6a2c"
+ },
+ {
+  "no": 42,
+  "name": "CGTN俄语HD",
+  "code": "Umai:CHAN/638071d299009"
+ },
+ {
+  "no": 43,
+  "name": "CGTN英文纪录HD",
+  "code": "Umai:CHAN/63a15d0ee63f3"
+ },
+ {
+  "no": 44,
+  "name": "CGTN英语HD",
+  "code": "Umai:CHAN/63806f4f64099"
+ },
+ {
+  "no": 45,
+  "name": "纪实科教HD",
+  "code": "Umai:CHAN/6a2b98b3b93f0"
+ },
+ {
+  "no": 51,
+  "name": "湖南卫视HD",
+  "code": "Umai:CHAN/181358@BESTV.SMG.SMG"
+ },
+ {
+  "no": 52,
+  "name": "浙江卫视HD",
+  "code": "Umai:CHAN/111130@BESTV.SMG.SMG"
+ },
+ {
+  "no": 53,
+  "name": "江苏卫视HD",
+  "code": "Umai:CHAN/111129@BESTV.SMG.SMG"
+ },
+ {
+  "no": 54,
+  "name": "东方卫视HD",
+  "code": "Umai:CHAN/111131@BESTV.SMG.SMG"
+ },
+ {
+  "no": 55,
+  "name": "北京卫视HD",
+  "code": "Umai:CHAN/181361@BESTV.SMG.SMG"
+ },
+ {
+  "no": 56,
+  "name": "深圳卫视HD",
+  "code": "Umai:CHAN/181362@BESTV.SMG.SMG"
+ },
+ {
+  "no": 57,
+  "name": "广东卫视HD",
+  "code": "Umai:CHAN/181359@BESTV.SMG.SMG"
+ },
+ {
+  "no": 58,
+  "name": "黑龙江卫视HD",
+  "code": "Umai:CHAN/181356@BESTV.SMG.SMG"
+ },
+ {
+  "no": 59,
+  "name": "天津卫视HD",
+  "code": "Umai:CHAN/3450000@BESTV.SMG.SMG"
+ },
+ {
+  "no": 60,
+  "name": "山东卫视HD",
+  "code": "Umai:CHAN/911992@BESTV.SMG.SMG"
+ },
+ {
+  "no": 61,
+  "name": "安徽卫视HD",
+  "code": "Umai:CHAN/3540416@BESTV.SMG.SMG"
+ },
+ {
+  "no": 62,
+  "name": "辽宁卫视HD",
+  "code": "Umai:CHAN/3450001@BESTV.SMG.SMG"
+ },
+ {
+  "no": 63,
+  "name": "东南卫视HD",
+  "code": "Umai:CHAN/3540417@BESTV.SMG.SMG"
+ },
+ {
+  "no": 64,
+  "name": "江西卫视HD",
+  "code": "Umai:CHAN/3468921@BESTV.SMG.SMG"
+ },
+ {
+  "no": 65,
+  "name": "重庆卫视HD",
+  "code": "Umai:CHAN/3840707@BESTV.SMG.SMG"
+ },
+ {
+  "no": 66,
+  "name": "贵州卫视HD",
+  "code": "Umai:CHAN/4252663@BESTV.SMG.SMG"
+ },
+ {
+  "no": 67,
+  "name": "宁夏卫视",
+  "code": "Umai:CHAN/160782@BESTV.SMG.SMG"
+ },
+ {
+  "no": 68,
+  "name": "广西卫视HD",
+  "code": "Umai:CHAN/5000045@BESTV.SMG.SMG"
+ },
+ {
+  "no": 69,
+  "name": "海南卫视HD",
+  "code": "Umai:CHAN/4252684@BESTV.SMG.SMG"
+ },
+ {
+  "no": 70,
+  "name": "河南卫视HD",
+  "code": "Umai:CHAN/5000044@BESTV.SMG.SMG"
+ },
+ {
+  "no": 71,
+  "name": "四川卫视HD",
+  "code": "Umai:CHAN/3840706@BESTV.SMG.SMG"
+ },
+ {
+  "no": 72,
+  "name": "吉林卫视HD",
+  "code": "Umai:CHAN/5000046@BESTV.SMG.SMG"
+ },
+ {
+  "no": 73,
+  "name": "山西卫视HD",
+  "code": "Umai:CHAN/1344@BESTV.SMG.SMG"
+ },
+ {
+  "no": 74,
+  "name": "云南卫视HD",
+  "code": "Umai:CHAN/5000043@BESTV.SMG.SMG"
+ },
+ {
+  "no": 75,
+  "name": "西藏卫视",
+  "code": "Umai:CHAN/77574@BESTV.SMG.SMG"
+ },
+ {
+  "no": 76,
+  "name": "内蒙古卫视HD",
+  "code": "Umai:CHAN/79469@BESTV.SMG.SMG"
+ },
+ {
+  "no": 77,
+  "name": "新疆卫视",
+  "code": "Umai:CHAN/126387@BESTV.SMG.SMG"
+ },
+ {
+  "no": 78,
+  "name": "青海卫视HD",
+  "code": "Umai:CHAN/67026@BESTV.SMG.SMG"
+ },
+ {
+  "no": 79,
+  "name": "河北卫视HD",
+  "code": "Umai:CHAN/100000002@BESTV.SMG.SMG"
+ },
+ {
+  "no": 80,
+  "name": "陕西卫视HD",
+  "code": "Umai:CHAN/6000056@BESTV.SMG.SMG"
+ },
+ {
+  "no": 81,
+  "name": "甘肃卫视HD",
+  "code": "Umai:CHAN/6000067@BESTV.SMG.SMG"
+ },
+ {
+  "no": 82,
+  "name": "BRTV卡酷少儿HD",
+  "code": "Umai:CHAN/164297@BESTV.SMG.SMG"
+ },
+ {
+  "no": 83,
+  "name": "金鹰卡通HD",
+  "code": "Umai:CHAN/6000057@BESTV.SMG.SMG"
+ },
+ {
+  "no": 84,
+  "name": "金鹰纪实HD",
+  "code": "Umai:CHAN/4766929@BESTV.SMG.SMG"
+ },
+ {
+  "no": 85,
+  "name": "中国教育-1HD",
+  "code": "Umai:CHAN/3138605@BESTV.SMG.SMG"
+ },
+ {
+  "no": 86,
+  "name": "中国教育-2",
+  "code": "Umai:CHAN/79471@BESTV.SMG.SMG"
+ },
+ {
+  "no": 87,
+  "name": "中国教育-4HD",
+  "code": "Umai:CHAN/6876519@BESTV.SMG.SMG"
+ },
+ {
+  "no": 88,
+  "name": "三沙卫视",
+  "code": "Umai:CHAN/63807b743da75"
+ },
+ {
+  "no": 89,
+  "name": "兵团卫视",
+  "code": "Umai:CHAN/126389@BESTV.SMG.SMG"
+ },
+ {
+  "no": 90,
+  "name": "山东教育",
+  "code": "Umai:CHAN/638072ea35948"
+ },
+ {
+  "no": 91,
+  "name": "厦门卫视",
+  "code": "Umai:CHAN/484994@BESTV.SMG.SMG"
+ },
+ {
+  "no": 93,
+  "name": "延边卫视",
+  "code": "Umai:CHAN/64ba3c92c8d9a"
+ },
+ {
+  "no": 94,
+  "name": "康巴卫视",
+  "code": "Umai:CHAN/64ba3c745c76a"
+ },
+ {
+  "no": 101,
+  "name": "快乐垂钓HD",
+  "code": "Umai:CHAN/638729b6002c4"
+ },
+ {
+  "no": 107,
+  "name": "多彩文体4K(测试)",
+  "code": "Umai:CHAN/1367710@BESTV.SMG.SMG"
+ },
+ {
+  "no": 108,
+  "name": "乐游HD(测试)",
+  "code": "Umai:CHAN/1368437@BESTV.SMG.SMG"
+ },
+ {
+  "no": 110,
+  "name": "游戏风云HD(测试)",
+  "code": "Umai:CHAN/1555894@BESTV.SMG.SMG"
+ },
+ {
+  "no": 111,
+  "name": "CHC家庭影院HD",
+  "code": "Umai:CHAN/63807601b19dd"
+ },
+ {
+  "no": 112,
+  "name": "CHC动作电影HD",
+  "code": "Umai:CHAN/6380763222d00"
+ },
+ {
+  "no": 113,
+  "name": "CHC影迷电影HD",
+  "code": "Umai:CHAN/6380764b172c9"
+ },
+ {
+  "no": 115,
+  "name": "书画",
+  "code": "Umai:CHAN/638076c7e6742"
+ },
+ {
+  "no": 118,
+  "name": "动漫秀场HD(测试)",
+  "code": "Umai:CHAN/1555886@BESTV.SMG.SMG"
+ },
+ {
+  "no": 119,
+  "name": "金色学堂HD(测试)",
+  "code": "Umai:CHAN/4492970@BESTV.SMG.SMG"
+ },
+ {
+  "no": 120,
+  "name": "四海钓鱼HD",
+  "code": "Umai:CHAN/63a43fd46549d"
+ },
+ {
+  "no": 121,
+  "name": "都市剧场HD(测试)",
+  "code": "Umai:CHAN/1555881@BESTV.SMG.SMG"
+ },
+ {
+  "no": 122,
+  "name": "法治天地HD(测试)",
+  "code": "Umai:CHAN/4492967@BESTV.SMG.SMG"
+ },
+ {
+  "no": 123,
+  "name": "生活时尚HD(测试)",
+  "code": "Umai:CHAN/1555893@BESTV.SMG.SMG"
+ },
+ {
+  "no": 124,
+  "name": "东方财经HD(测试)",
+  "code": "Umai:CHAN/6880079@BESTV.SMG.SMG"
+ },
+ {
+  "no": 125,
+  "name": "风云足球HD",
+  "code": "Umai:CHAN/638077160c04a"
+ },
+ {
+  "no": 126,
+  "name": "高尔夫网球HD",
+  "code": "Umai:CHAN/63807743b61bb"
+ },
+ {
+  "no": 127,
+  "name": "央视台球HD",
+  "code": "Umai:CHAN/6380775932cff"
+ },
+ {
+  "no": 128,
+  "name": "兵器科技HD",
+  "code": "Umai:CHAN/638077907bdcd"
+ },
+ {
+  "no": 129,
+  "name": "世界地理HD",
+  "code": "Umai:CHAN/638077a61f4f3"
+ },
+ {
+  "no": 130,
+  "name": "老故事",
+  "code": "Umai:CHAN/638077e0360b8"
+ },
+ {
+  "no": 131,
+  "name": "第一剧场HD",
+  "code": "Umai:CHAN/638077f5ca035"
+ },
+ {
+  "no": 132,
+  "name": "风云音乐HD",
+  "code": "Umai:CHAN/63807810519fb"
+ },
+ {
+  "no": 133,
+  "name": "汽摩",
+  "code": "Umai:CHAN/638078298b09d"
+ },
+ {
+  "no": 134,
+  "name": "怀旧剧场HD",
+  "code": "Umai:CHAN/6380783f9a29a"
+ },
+ {
+  "no": 135,
+  "name": "电视指南HD",
+  "code": "Umai:CHAN/638078586a829"
+ },
+ {
+  "no": 136,
+  "name": "女性时尚HD",
+  "code": "Umai:CHAN/638078715ba68"
+ },
+ {
+  "no": 137,
+  "name": "梨园HD",
+  "code": "Umai:CHAN/6380788ba7bed"
+ },
+ {
+  "no": 138,
+  "name": "文物宝库HD",
+  "code": "Umai:CHAN/638078a346161"
+ },
+ {
+  "no": 139,
+  "name": "武术世界HD",
+  "code": "Umai:CHAN/638078be5d654"
+ },
+ {
+  "no": 151,
+  "name": "哈哈炫动HD(测试)",
+  "code": "Umai:CHAN/4641019@BESTV.SMG.SMG"
+ },
+ {
+  "no": 152,
+  "name": "嘉佳卡通(测试)",
+  "code": "Umai:CHAN/484998@BESTV.SMG.SMG"
+ },
+ {
+  "no": 153,
+  "name": "睛彩广场舞(测试)",
+  "code": "Umai:CHAN/6000127@BESTV.SMG.SMG"
+ },
+ {
+  "no": 154,
+  "name": "睛彩青少(测试)",
+  "code": "Umai:CHAN/6000126@BESTV.SMG.SMG"
+ },
+ {
+  "no": 155,
+  "name": "睛彩篮球",
+  "code": "3000000020000011529"
+ },
+ {
+  "no": 156,
+  "name": "睛彩竞技",
+  "code": "3000000020000011528"
+ },
+ {
+  "no": 205,
+  "name": "国学频道",
+  "code": "Umai:CHAN/63807326aa5bb"
+ },
+ {
+  "no": 207,
+  "name": "环球奇观",
+  "code": "Umai:CHAN/6380730852766"
+ }
+]
