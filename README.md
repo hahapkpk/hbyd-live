@@ -1,13 +1,13 @@
 # hbyd-live
 
-湖北移动 魔百和 **M301H**（海思 Hi3798MV300，Android 4.4.2，BesTV 百视通桌面）的直播频道清单，以及一份可直接给其它电视盒子订阅的 m3u。
+湖北移动 魔百和 **M301H**（海思 Hi3798MV300 / Android 4.4.2 / BesTV 桌面）上的 **117 个直播频道**，以及一份可直接给其它电视盒子订阅的 m3u。
 
 ## 文件
 
 | 文件 | 内容 |
 |---|---|
-| `hbyd-live.m3u` | 52 个频道的可播源（CCTV 全套 + 各省卫视 + 金鹰卡通），每个频道 1–3 条，均已验证到 TS 分片 |
-| `hbyd_channels.json` | 盒子上真实的 **117 个频道**清单（编号 / 名称 / 移动频道码 `Umai:CHAN/...`） |
+| `hbyd-live.m3u` | 117 个台的订阅列表，**114 个台可用**（101 个走湖北移动 CDN 直连，13 个走公共源兜底） |
+| `hbyd_channels.json` | 盒子上的原始频道表（编号 / 名称 / 移动频道码 `Umai:CHAN/...`） |
 
 ## 订阅地址
 
@@ -15,40 +15,50 @@
 https://raw.githubusercontent.com/hahapkpk/hbyd-live/main/hbyd-live.m3u
 ```
 
-TVBox / TiviMate / DIYP / MyTV 都可直接填这个地址。EPG 已内置在 m3u 头部：
+TVBox / TiviMate / DIYP / MyTV 直接填这个地址即可。EPG 已内置：
 `x-tvg-url="https://live.fanmingming.com/e.xml"`。
+
+## 地址是怎么来的
+
+盒子客户端播放时用的是带签名的地址，没法复用：
+
+```
+http://huaweicdn.hb.chinamobile.com/PLTV/88888888/224/<id>/index.m3u8?accountinfo=~~V2.0~<每次现签>&GuardEncType=2
+```
+
+同一个频道在湖北移动的 ZTE CDN 上还有一个**不带 token** 的入口，用盒子数据库里的频道码直接拼得出来：
+
+```
+http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN<频道码去掉分隔符>/index.m3u8?m3u8_level=2
+```
+
+例：CCTV-1 的频道码是 `Umai:CHAN/111128@BESTV.SMG.SMG`，对应
+`…/UmaiCHAN111128BESTVSMGSMG/index.m3u8?m3u8_level=2`。
+
+这条路上限是**移动家宽**（CDN 按运营商网络放行）；联通/电信宽带访问不到时，m3u 里的公共源兜底条目仍然可用。
 
 ## 覆盖情况
 
-- **52 / 117** 个频道有可用的公共源。
-- 未覆盖的 65 个是：湖北本地台（湖北经视、湖北综合、垄上、影视、教育、公共）、CGTN 各语种、中国教育 1/2/4、以及 CHC / 睛彩 / 乐游 / 游戏风云 / 梨园 等付费与测试频道。这些在盒子上能看（走移动 IPTV 专网），但公网没有稳定源；`hbyd_channels.json` 里保留了它们的频道码，方便以后自己补。
-- 公共源会失效。本文件里每条 URL 在 **2026-11-28 17:45 CST** 都做过「跟随 master playlist → 取到首块 TS 分片（0x47 同步字节）」的验证，不是只看 HTTP 200。
+- **101 台**：湖北移动 CDN 直连，含全部 CCTV、主要卫视、**湖北经视 / 湖北综合 / 湖北垄上 / 湖北影视 / 湖北教育**等本地台。
+- **13 台**：公共源兜底（湖南卫视、重庆卫视、贵州卫视、宁夏卫视、海南卫视、四川卫视、山西卫视、西藏卫视、内蒙古卫视、新疆卫视、青海卫视、河北卫视、兵团卫视）。
+- **3 台缺失**：BRTV 卡酷少儿、睛彩篮球、睛彩竞技（前两个的频道码不是 `Umai:CHAN` 格式，第三个没找到可用源）。
 
-## 为什么不能直接把盒子自己的播放地址扒出来用
+公共源会失效；直连的 101 个台不依赖第三方，稳定性由移动 CDN 决定。
 
-盒子播放的是移动 IPTV 流，地址形如：
-
-```
-http://huaweicdn.hb.chinamobile.com/PLTV/88888888/224/<channelid>/index.m3u8?accountinfo=~~~V2.0~<签名>&GuardEncType=2&tenantId=8601
-```
-
-- `accountinfo` 是**每次播放时由移动鉴权服务现签**的（含设备 ID、时间戳、频道码），分钟级过期；
-- 裸地址（不带签名）请求会 `302` 到一个带 `hms_devid`/`RTS` 的地址，然后 `403`；
-- 所以抓到的地址只能给**同一台盒子**当场用，做进静态 m3u 在别的设备上放不了。
-
-想复刻这条链路，需要像客户端那样带账号鉴权去换签名地址，属于另做一个播放器的范畴，不在本仓库范围。
-
-## 复现方式
+## 复现
 
 ```bash
-# 1. 盒子开 ADB 后用 root 取出频道库
 adb connect <盒子IP>:30016
 adb shell "sqlite3 /data/data/com.bestv.ott.baseservices/databases/channellist.db \
   'select no,name,channelcode from channellist'"
+```
 
-# 2. 公共源取自 best-fan/iptv-sources 的 cn_all_status.m3u8，按频道名对齐后逐条验证
+拿到频道码后按上面的规则拼地址，用 ffmpeg 验证是否真的出流：
+
+```bash
+ffmpeg -v error -t 2 -i "<地址>" -f null -
 ```
 
 ## 说明
 
-所有播放源均收集自互联网，仅供个人测试与家庭使用，请勿商用。本仓库不存储任何流媒体内容。
+仅用于家庭自用与测试，请勿商用。本仓库不存储任何流媒体内容，所有地址归运营商所有。
